@@ -30,6 +30,12 @@ class ContactController extends Controller
             'email' => ['required', 'email', 'max:160'],
             'company' => ['nullable', 'string', 'max:160'],
             'message' => ['required', 'string', 'max:5000'],
+            'utm_source' => ['nullable', 'string', 'max:100'],
+            'utm_medium' => ['nullable', 'string', 'max:100'],
+            'utm_campaign' => ['nullable', 'string', 'max:100'],
+            'utm_term' => ['nullable', 'string', 'max:100'],
+            'utm_content' => ['nullable', 'string', 'max:100'],
+            'landing' => ['nullable', 'string', 'max:200'],
         ], [
             'name.required' => 'Skriv ditt namn.',
             'email.required' => 'Skriv din e-postadress.',
@@ -53,6 +59,11 @@ class ContactController extends Controller
             return $this->failed($request);
         }
 
+        // Var besökaren kom ifrån, t.ex. "google / cpc / sok-skane". Tom om ingen UTM fanns.
+        $origin = collect([$data['utm_source'] ?? null, $data['utm_medium'] ?? null, $data['utm_campaign'] ?? null])
+            ->filter()
+            ->implode(' / ');
+
         $payload = [
             'source' => config('contact.source'),
             'name' => $data['name'],
@@ -61,13 +72,16 @@ class ContactController extends Controller
             'message' => $data['message'],
             'submitted_at' => now()->toIso8601String(),
             'page' => $request->headers->get('referer'),
+            'origin' => $origin ?: null,
+            'landing' => $data['landing'] ?? null,
             // Läses av t.ex. Slack, Teams och Discord-kompatibla webhooks.
             'text' => sprintf(
-                "Nytt meddelande från %s\n*Namn:* %s\n*E-post:* %s\n*Företag:* %s\n\n%s",
+                "Nytt meddelande från %s\n*Namn:* %s\n*E-post:* %s\n*Företag:* %s\n*Källa:* %s\n\n%s",
                 config('contact.source'),
                 $data['name'],
                 $data['email'],
                 $data['company'] ?: '–',
+                $origin ?: '–',
                 $data['message']
             ),
         ];

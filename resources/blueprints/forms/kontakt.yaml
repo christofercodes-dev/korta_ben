@@ -33,3 +33,39 @@ tabs:
               display: Meddelande
               validate:
                 - required
+          -
+            handle: utm_source
+            field:
+              type: text
+              display: 'Källa (utm_source)'
+              visibility: read_only
+          -
+            handle: utm_medium
+            field:
+              type: text
+              display: 'Medium (utm_medium)'
+              visibility: read_only
+          -
+            handle: utm_campaign
+            field:
+              type: text
+              display: 'Kampanj (utm_campaign)'
+              visibility: read_only
+          -
+            handle: utm_term
+            field:
+              type: text
+              display: 'Sökord (utm_term)'
+              visibility: read_only
+          -
+            handle: utm_content
+            field:
+              type: text
+              display: 'Innehåll (utm_content)'
+              visibility: read_only
+          -
+            handle: landing
+            field:
+              type: text
+              display: 'Landningssida'
+              visibility: read_only

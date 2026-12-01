@@ -2,6 +2,8 @@
  * Kontaktformuläret skickas med fetch (webhook via ContactController).
  * Utan JavaScript skickas det som ett vanligt formulär och landar på /kontakt?skickat=1.
  */
+import { getAttribution } from './tracking.js';
+
 export default function initContactForm() {
 
     const form = document.querySelector('[data-contact-form]');
@@ -29,10 +31,14 @@ export default function initContactForm() {
 
         try {
 
+            // Var besökaren kom ifrån (UTM), om det finns. Följer med till Forms och Slack.
+            const body = new FormData(form);
+            Object.entries(getAttribution()).forEach(([key, value]) => body.append(key, value));
+
             const response = await fetch(form.action, {
                 method: 'POST',
                 headers: { 'Accept': 'application/json' },
-                body: new FormData(form),
+                body,
             });
 
             if (response.ok) {

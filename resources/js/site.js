@@ -7,6 +7,7 @@ import initLottie from './components/lottie.js';
 import initNavbar from './components/navbar.js';
 import initProjectsGrid from './components/projects-grid.js';
 import initProjects from './components/projects.js';
+import initTracking from './components/tracking.js';
 import initReveal from './components/reveal.js';
 import initServicesPage from './components/services-page.js';
 import initVideo from './components/video.js';
@@ -306,6 +307,7 @@ aboutElements.forEach((element) => observer.observe(element));
     initProjects,
     initReveal,
     initServicesPage,
+    initTracking,
     initVideo,
 ].forEach((init) => {
 
