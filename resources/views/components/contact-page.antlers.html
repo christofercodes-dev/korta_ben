@@ -134,9 +134,7 @@
 
                         </div>
 
-                        <div class="contact-form-submit mt-14 flex flex-col gap-8 md:mt-20 md:flex-row md:items-center md:justify-between">
-
-                            <p class="max-w-[360px] text-[12px] leading-[1.6] text-white/45 empty:hidden" data-contact-status role="status" aria-live="polite">{{ if get:fel }}Det gick inte att skicka just nu. Mejla mig gärna direkt i stället.{{ /if }}</p>
+                        <div class="contact-form-submit mt-14 flex flex-col gap-8 md:mt-20 md:flex-row md:items-center md:gap-10">
 
                             <button
                                 type="submit"
@@ -145,6 +143,8 @@
                                 <span>Skicka</span>
                                 <span class="transition-transform duration-500 ease-[cubic-bezier(.16,1,.3,1)] group-hover:translate-x-2">→</span>
                             </button>
+
+                            <p class="max-w-[360px] text-[12px] leading-[1.6] text-white/45 empty:hidden" data-contact-status role="status" aria-live="polite">{{ if get:fel }}Det gick inte att skicka just nu. Mejla mig gärna direkt i stället.{{ /if }}</p>
 
                         </div>
                     </form>
