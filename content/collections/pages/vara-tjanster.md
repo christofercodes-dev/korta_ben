@@ -3,7 +3,7 @@ id: b5ceb4f9-536f-4e66-9366-7a717b6da4c1
 blueprint: tjanster
 template: services-page
 title: 'Våra tjänster'
-approach_content: 'Vi börjar alltid med att lyssna. Vad vill du säga, till vem och varför? Sedan skalar vi bort allt onödigt tills det som är kvar är enkelt, tydligt och känns som er. Vi jobbar i liten skala, vilket gör att du får snabba svar, korta vägar och någon som verkligen kan ditt projekt.'
+approach_content: 'Vi börjar alltid med att lyssna. Vad vill du säga, till vem och varför? Sedan skalar vi bort allt onödigt tills det som är kvar är enkelt, tydligt och känns som er. Vi jobbar i liten skala, vilket ger korta vägar och snabba svar från någon som verkligen kan ditt projekt.'
 updated_by: 8cce3c2a-81f7-466f-82d2-a84d4fe56c01
 updated_at: 1788640883
 services:
@@ -38,6 +38,6 @@ services:
     type: services
     enabled: true
 seo_title: 'Tjänster – Foto, film, content och kampanjer'
-seo_description: 'Idé och strategi, foto, film, content, kampanjer och webb. Korta ben är en liten kreativ studio som tar dig från första idé till färdigt uttryck.'
+seo_description: 'Idé och strategi, foto, film, content, kampanjer och webb. Korta ben är en liten kreativ byrå som tar dig från första idé till färdigt uttryck.'
 ---
-Vi hjälper dig från första idé till färdigt uttryck. Du får en liten studio som gör det mesta själv, så blir det snabbare, enklare och mer personligt.
+Vi hjälper dig från första idé till färdigt uttryck. Hos oss får du en liten byrå som gör det mesta själv, och på så vis blir det enklare, snabbare och mer personligt.

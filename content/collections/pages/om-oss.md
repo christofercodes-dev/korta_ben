@@ -7,13 +7,13 @@ updated_at: 1795512870
 template: about
 about_title: 'Vi tror att de bästa idéerna är enkla att förstå och svåra att glömma.'
 section_title: 'om oss'
-big_title: 'Bra idéer. Enkelt språk. På riktigt.'
+big_title: 'Bra idéer. Tydligt språk. På riktigt.'
 about_content: |-
-  Att vara från Stockamöllan kan låta som en ursäkt, men vi ser det som hela poängen.
+  Att vara från Stockamöllan kan låta som en ursäkt, men för oss är det hela poängen.
 
-  Det enda bruset här är det från Rönne å. Den enda distraktionen kommer från naturen. Det är en perfekt plats att utgå från när man ska skapa något som känns.
+  Det enda bruset här är det från Rönne å. Den enda distraktionen kommer från naturen, och det är en perfekt plats att utgå från när man ska skapa något som känns.
 
-  Vi vill att saker ska kännas på riktigt. Bilder där folk ser ut som folk. Film som sticker ut. Texter som låter som en människa och inte som en serverhall.
+  Vi vill att det vi producerar ska kännas på riktigt. Bilder där folk ser ut som folk. Film som sticker ut och texter som låter mänskliga, inte som en serverhall.
 team:
   -
     id: k_m41Oi8y8eic_pDxRRCm
@@ -58,7 +58,7 @@ team:
     type: person
     enabled: true
 seo_title: 'Om Korta ben – Vilka vi är'
-seo_description: 'Korta ben är en liten kreativ studio i Stockamöllan. Vi gillar bra idéer, enkelt språk och saker som känns på riktigt. Möt oss och läs mer om hur vi jobbar.'
+seo_description: 'Korta ben är en liten kreativ byrå i Stockamöllan. Vi gillar bra idéer, enkelt språk och saker som känns på riktigt. Möt oss och läs mer om hur vi jobbar.'
 seo_noindex: false
 ---
-Vi hjälper företag att hitta rätt ord, rätt bilder och rätt känsla, från första idé till färdigt resultat. Du jobbar nära dem som faktiskt gör jobbet.
+Vi hjälper företag att hitta rätt ord, rätt bilder och rätt känsla, från första idé till färdigt resultat. Du arbetar nära dem som faktiskt gör jobbet.
