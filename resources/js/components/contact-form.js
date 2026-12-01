@@ -37,6 +37,10 @@ export default function initContactForm() {
 
             if (response.ok) {
 
+                // Konvertering för Google Tag Manager. Skickas först när meddelandet är sparat.
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push({ event: 'contact_form_submit' });
+
                 const done = document.createElement('p');
 
                 done.className = 'mt-16 max-w-[520px] text-[17px] leading-[1.6] text-white/70 md:mt-24';

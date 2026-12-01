@@ -12,6 +12,9 @@ return [
     // Fathom Analytics (cookielös statistik). Laddas bara när sajten är indexerbar, alltså i produktion.
     'fathom_site_id' => env('FATHOM_SITE_ID', 'UXVEXJET'),
 
+    // Google Tag Manager (Google Ads-konvertering m.m.). Laddas bara när sajten är indexerbar, alltså i produktion.
+    'gtm_id' => env('GTM_ID', 'GTM-P97B9JFL'),
+
     'site_name' => 'Korta ben',
 
     'default_title' => 'Korta ben – Kreativ byrå för varumärken, film och kampanjer',
