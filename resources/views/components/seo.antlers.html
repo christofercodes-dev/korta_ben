@@ -2,6 +2,7 @@
 {{ _title = (seo_title ?? (uri == '/' ? config:seo:default_title : title)) }}
 {{ _desc = (seo_description ?? description ?? config:seo:default_description) }}
 {{ _is_project = (collection:handle == 'projects') }}
+{{ _is_service = (segment_1 == 'tjanster' && segment_2) }}
 
 <title>{{ _title | sanitize }}{{ if uri != '/' && !seo_title }} – {{ config:seo:site_name }}{{ /if }}</title>
 <meta name="description" content="{{ _desc | strip_tags | collapse_whitespace | truncate:160 | sanitize }}">
@@ -109,6 +110,45 @@
                 { "@type": "ListItem", "position": 3, "name": {{ title | json }}, "item": {{ permalink | json }} }
             ]
         }
+    ]
+}
+</script>
+{{ /if }}
+{{ if _is_service }}
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Service",
+            "name": {{ (heading ?? title) | json }},
+            "description": {{ _desc | strip_tags | collapse_whitespace | truncate:300 | json }},
+            "url": {{ permalink | json }},
+            "areaServed": "Skåne",
+            "provider": {
+                "@type": "Organization",
+                "name": {{ config:seo:site_name | json }},
+                "url": {{ config:app:url | json }}
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Start", "item": {{ config:app:url | json }} },
+                { "@type": "ListItem", "position": 2, "name": "Tjänster", "item": "{{ config:app:url }}/vara-tjanster" },
+                { "@type": "ListItem", "position": 3, "name": {{ title | json }}, "item": {{ permalink | json }} }
+            ]
+        }{{ if faq }},
+        {
+            "@type": "FAQPage",
+            "mainEntity": [{{ faq }}
+                {
+                    "@type": "Question",
+                    "name": {{ question | json }},
+                    "acceptedAnswer": { "@type": "Answer", "text": {{ answer | json }} }
+                }{{ unless last }},{{ /unless }}{{ /faq }}
+            ]
+        }{{ /if }}
     ]
 }
 </script>

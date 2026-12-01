@@ -4,8 +4,8 @@ blueprint: project
 title: Mouldex
 category:
   - foto
-  - video
-  - web
+  - film
+  - webb
 image: mouldex-kortaben-2090.jpg
 hero_image: mouldex-kortaben-2090.jpg
 project_content:

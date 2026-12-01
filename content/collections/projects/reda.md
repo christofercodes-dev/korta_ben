@@ -4,9 +4,9 @@ blueprint: project
 title: Reda
 category:
   - foto
-  - video
-  - campaign
-  - web
+  - film
+  - kampanj
+  - webb
 image: 'free_3,5x2in_business_card_mockup_3.jpg'
 hero_image: web-presentation-reda.jpg
 description: |-

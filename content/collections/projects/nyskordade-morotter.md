@@ -4,8 +4,8 @@ blueprint: project
 title: 'Nyskördade Morötter'
 category:
   - foto
-  - video
-  - web
+  - film
+  - webb
 image: nyskordademorotter-kortaben-0591.jpg
 hero_image: nyskordademorotter-kortaben-0591.jpg
 project_content:

@@ -4,7 +4,7 @@ blueprint: project
 title: Edd
 category:
   - foto
-  - video
+  - film
 image: edd-presentation-template.jpg
 updated_by: 11553726-99a7-47ab-9700-9ae359dd6102
 updated_at: 1793716086

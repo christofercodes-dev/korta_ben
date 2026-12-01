@@ -18,11 +18,11 @@ tabs:
             field:
               type: terms
               taxonomies:
-                - categories
+                - tjanster
               create: true
               mode: select
               display: Kategorier
-              instructions: 'Välj en eller flera. Visas ovanför projektnamnet. Nya kategorier läggs till under Taxonomies → Kategorier, eller direkt här.'
+              instructions: 'Välj en eller flera. Visas ovanför projektnamnet. Nya kategorier läggs till under Taxonomies → Tjänster, eller direkt här.'
               validate:
                 - required
           -

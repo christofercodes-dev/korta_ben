@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use Illuminate\Http\Response;
 use Statamic\Facades\Entry;
+use Statamic\Facades\Term;
 
 class SeoController extends Controller
 {
@@ -23,7 +24,14 @@ class SeoController extends Controller
             ->where('published', true)
             ->get()
             ->filter(fn ($entry) => $entry->url() && ! $entry->get('seo_noindex'))
-            ->sortBy(fn ($entry) => $entry->url() === '/' ? '' : $entry->url());
+            ->map(fn ($entry) => ['url' => $entry->absoluteUrl(), 'lastmod' => $entry->lastModified()->toAtomString()]);
+
+        // Tjänstesidorna (taxonomin "tjanster").
+        $terms = Term::whereTaxonomy('tjanster')
+            ->filter(fn ($term) => ! $term->get('seo_noindex'))
+            ->map(fn ($term) => ['url' => $term->absoluteUrl(), 'lastmod' => $term->lastModified()->toAtomString()]);
+
+        $entries = $entries->concat($terms)->sortBy(fn ($row) => rtrim(str_replace(url('/'), '', $row['url']), '/'));
 
         $xml = view('sitemap', ['entries' => $entries])->render();
 

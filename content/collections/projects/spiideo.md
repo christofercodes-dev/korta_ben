@@ -3,7 +3,7 @@ id: d7d3c2fd-4a3f-467e-ae3e-caa2bfd925ae
 blueprint: project
 title: Spiideo
 category:
-  - campaign
+  - kampanj
 image: 3-2.png
 updated_by: 11553726-99a7-47ab-9700-9ae359dd6102
 updated_at: 1794825182

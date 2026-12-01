@@ -4,9 +4,9 @@ blueprint: project
 title: Oqto
 category:
   - foto
-  - video
-  - campaign
-  - web
+  - film
+  - kampanj
+  - webb
 image: oqto-presentation-template.jpg
 project_content:
   -

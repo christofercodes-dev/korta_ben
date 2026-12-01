@@ -4,8 +4,8 @@ blueprint: project
 title: 'Helsingborg Stadsteater'
 category:
   - foto
-  - video
-  - campaign
+  - film
+  - kampanj
 image: 20x43-mm.jpg
 hero_image: 20x43-mm.jpg
 project_content:

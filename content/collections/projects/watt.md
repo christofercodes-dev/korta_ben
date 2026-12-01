@@ -4,9 +4,9 @@ blueprint: project
 title: Watt
 category:
   - foto
-  - video
-  - campaign
-  - web
+  - film
+  - kampanj
+  - webb
 image: watt-presentation-template8.jpg
 project_content:
   -

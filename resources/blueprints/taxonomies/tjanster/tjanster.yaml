@@ -1,0 +1,93 @@
+title: Tjänst
+tabs:
+  main:
+    display: Tjänstesida
+    sections:
+      -
+        fields:
+          -
+            handle: title
+            field:
+              type: text
+              display: Namn
+              instructions: 'Kort namn, visas som kategori på projekten och i menyer. T.ex. "Film".'
+              required: true
+              validate:
+                - required
+          -
+            handle: heading
+            field:
+              type: text
+              display: Sidrubrik (H1)
+              instructions: 'Stor rubrik på tjänstesidan. Ta med sökordet naturligt, t.ex. "Filmproduktion i Skåne".'
+          -
+            handle: intro
+            field:
+              type: textarea
+              display: Ingress
+              instructions: 'Två–tre meningar högst upp på sidan.'
+          -
+            handle: content
+            field:
+              type: markdown
+              display: Text
+              instructions: 'Längre beskrivning. Skriv för människor först, sökmotorer sen.'
+              restrict: false
+          -
+            handle: points
+            field:
+              type: grid
+              display: Det här gör vi
+              instructions: 'Tre–sex punkter, t.ex. olika typer av uppdrag.'
+              mode: stacked
+              add_row: 'Lägg till punkt'
+              fullscreen: false
+              fields:
+                -
+                  handle: title
+                  field:
+                    type: text
+                    display: Rubrik
+                -
+                  handle: text
+                  field:
+                    type: textarea
+                    display: Text
+          -
+            handle: faq
+            field:
+              type: grid
+              display: Vanliga frågor
+              instructions: 'Visas längst ner och skickas även till Google som FAQ. Svara kort och ärligt.'
+              mode: stacked
+              add_row: 'Lägg till fråga'
+              fullscreen: false
+              fields:
+                -
+                  handle: question
+                  field:
+                    type: text
+                    display: Fråga
+                -
+                  handle: answer
+                  field:
+                    type: textarea
+                    display: Svar
+  sidebar:
+    display: Sidebar
+    sections:
+      -
+        display: SEO
+        fields:
+          -
+            import: seo
+      -
+        fields:
+          -
+            handle: slug
+            field:
+              type: slug
+              display: Slug
+              instructions: 'Ändra inte i efterhand. Slugen är adressen (/tjanster/...) och kopplas till projekten.'
+              localizable: true
+              validate: 'max:200'

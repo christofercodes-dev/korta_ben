@@ -37,11 +37,27 @@
                     Projekt
                 </a>
 
+                <a href="/vara-tjanster" class="w-fit text-[11px] text-white/70 transition-colors duration-300 hover:text-white">
+                    Tjänster
+                </a>
+
                 <a href="/kontakt"
                     class="w-fit text-[11px] text-white/70 transition-colors duration-300 hover:text-white">
                     Kontakt
                 </a>
 
+            </nav>
+
+            <p class="mb-5 mt-10 text-[8px] uppercase tracking-[0.25em] text-white/30">
+                Tjänster
+            </p>
+
+            <nav class="flex flex-col gap-3">
+                {{ taxonomy:tjanster }}
+                    <a href="{{ url }}" class="w-fit text-[11px] text-white/70 transition-colors duration-300 hover:text-white">
+                        {{ title }}
+                    </a>
+                {{ /taxonomy:tjanster }}
             </nav>
 
         </div>

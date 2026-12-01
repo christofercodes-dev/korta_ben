@@ -4,8 +4,8 @@ blueprint: project
 title: 'Malmö mot Diskriminering'
 category:
   - foto
-  - video
-  - web
+  - film
+  - webb
 image: holding-mobile-mockup-01-.jpg
 updated_by: 11553726-99a7-47ab-9700-9ae359dd6102
 updated_at: 1793870577

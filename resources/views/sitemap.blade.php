@@ -2,8 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 @foreach ($entries as $entry)
     <url>
-        <loc>{{ $entry->absoluteUrl() }}</loc>
-        <lastmod>{{ $entry->lastModified()->toAtomString() }}</lastmod>
+        <loc>{{ $entry['url'] }}</loc>
+        <lastmod>{{ $entry['lastmod'] }}</lastmod>
     </url>
 @endforeach
 </urlset>

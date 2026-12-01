@@ -4,9 +4,9 @@ blueprint: project
 title: Spillvac
 category:
   - foto
-  - video
-  - campaign
-  - web
+  - film
+  - kampanj
+  - webb
 image: spillvac-web-presentation-template.jpg
 hero_image: spillvac-web-presentation-template.jpg
 project_content:

@@ -3,10 +3,10 @@ id: 890b9f75-77d5-4dff-8e4f-376cf40487ce
 blueprint: project
 title: Funplays
 category:
-  - campaign
-  - video
+  - kampanj
+  - film
   - foto
-  - web
+  - webb
 image: fp-presentation-template.jpg
 hero_image: fp-presentation-template.jpg
 project_content:
