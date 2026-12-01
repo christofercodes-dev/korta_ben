@@ -13,7 +13,7 @@ return [
     'fathom_site_id' => env('FATHOM_SITE_ID', 'UXVEXJET'),
 
     // Google Tag Manager (Google Ads-konvertering m.m.). Laddas bara när sajten är indexerbar, alltså i produktion.
-    'gtm_id' => env('GTM_ID', 'GTM-P97B9JFL'),
+    'gtm_id' => env('GTM_ID', 'GTM-NRHTFBTP'),
 
     'site_name' => 'Korta ben',
 
